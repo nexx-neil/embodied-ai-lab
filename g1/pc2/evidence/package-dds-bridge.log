@@ -1,0 +1,29 @@
+PASS  snap read  
+PASS  lowstate CRC parity (good accepted)  n_rx 503
+PASS  lowstate CRC parity (bad dropped)  n_crc_bad 5 (sent ~7)
+PASS  snapshot q parity  
+PASS  snapshot fields  temp3 [33. 43.] acc [0.         0.         9.81000042]
+PASS  tick moving  age 3.05 ms
+PASS  ring contiguous  n 89 lost 0 tick steps [1 2]
+PASS  ring keys  
+PASS  no lowcmd before first command  
+PASS  first command published  latency 0.65 ms
+PASS  lowcmd CRC parity (C++ vs SDK Python)  0xfc7dde03 vs 0xfc7dde03
+PASS  lowcmd values  
+PASS  lowcmd modes / mode_machine  
+PASS  stream rate 500 + NOW  533.6 Hz, gap p99 3.01 max 11.48 ms
+PASS  NOW latency  p50 0.780 p99 2.551 max 2.642 ms (n 70)
+PASS  watch counts (self-delivery)  lc_count 1075 n_pub 1075
+PASS  bridge-side publish gaps  max gap 2.23 ms, >2 periods 0, slowest Write 0.26 ms
+PASS  q measured  
+PASS  watchdog fired  
+PASS  watchdog damping cmd  
+PASS  watchdog latched  
+PASS  QUIT stops stream  rc 0
+1798207503.714131 [2]  g1_bridge: selected interface "lo" is not multicast-capable: disabling multicast
+[bridge] up: domain 2 iface 'lo' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_14 sock /tmp/g1b_14.sock pid 22
+[bridge] first runner command: rt/lowcmd stream starts
+[bridge] WATCHDOG (runner silent, last command 100.6 ms ago): latched damping kd 3.0
+[bridge] QUIT: 1249 lowcmd published, 0 failed
+
+ALL PASS

@@ -1,0 +1,7 @@
+Expected final frame: 1096; completed: False
+DAMP: main loop stalled: no new command for 50.5 ms in POLICY (limit 50 ms); clean bridge exit: True
+Bridge LowCmd 12727, failed 0, watchdog 0; CRC 0; ring lost 0
+HOLD: 1.00 s, max ref-tilt nan deg, max temp 0 C
+STANDBY_PRE: 12.00 s, max ref-tilt 1.24 deg, max temp 0 C
+POLICY: 2.00 s, max ref-tilt 2.11 deg, max temp 0 C
+stall: PASS

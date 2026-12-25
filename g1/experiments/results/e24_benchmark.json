@@ -1,0 +1,45 @@
+{
+ "summary": {
+  "clips": 1,
+  "failed": 0,
+  "mean_norm_return": 0.8053512364598764,
+  "step_weighted_norm_return": 0.8053512364598764,
+  "tilt_mean_deg": 2.9048045360258894,
+  "tilt_max_deg_p50": 8.495187759399414,
+  "tilt_max_deg_p95": 8.495187759399414,
+  "tilt_max_deg_max": 8.495187759399414,
+  "clips_tilt_over_20deg": 0,
+  "terms": {
+   "motion_global_root_pos": 0.00821581208499432,
+   "motion_global_root_ori": 0.0088230644233029,
+   "motion_body_pos": 0.019078403358146506,
+   "motion_body_ori": 0.015229860651786477,
+   "motion_body_lin_vel": 0.015975319263385225,
+   "motion_body_ang_vel": 0.01532199758774819,
+   "action_rate_l2": -0.0020279780016666995,
+   "joint_limit": -8.13286428899252e-05
+  }
+ },
+ "clips": [
+  {
+   "name": "shanshen_duosuomao_lean35kfs_pad2",
+   "frames": 1097,
+   "steps": 1097,
+   "norm_return": 0.8053512364598764,
+   "failed": false,
+   "fail_step": -1,
+   "terms": {
+    "motion_global_root_pos": 0.00821581208499432,
+    "motion_global_root_ori": 0.0088230644233029,
+    "motion_body_pos": 0.019078403358146506,
+    "motion_body_ori": 0.015229860651786477,
+    "motion_body_lin_vel": 0.015975319263385225,
+    "motion_body_ang_vel": 0.01532199758774819,
+    "action_rate_l2": -0.0020279780016666995,
+    "joint_limit": -8.13286428899252e-05
+   },
+   "tilt_mean_deg": 2.9048045360258894,
+   "tilt_max_deg": 8.495187759399414
+  }
+ ]
+}

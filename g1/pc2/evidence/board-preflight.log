@@ -1,0 +1,22 @@
+OFFLINE_ONLY 29 joints 1097 frames at 50 Hz, CPU ONNX p50/p99/max ms [3.7119785  3.74571536 3.76862   ]
+lowstate 1042 Hz over 5.0 s; gap p50 0.987 p99 1.164 max 1.391 ms; ring entries lost 0; CRC bad total 0 of 5747
+mode_machine 5  mode_pr 0  tick 2683537  max temp 47 C  quat [-0.091  0.003  0.004  0.996]  motorstate nonzero 0
+rt/lowcmd samples from other publishers during the check: 0
+[bridge] up (LISTEN ONLY: no rt/lowcmd writer): domain 0 iface 'eth0' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_6206 sock /tmp/g1b_6206.sock pid 6207
+[bridge] QUIT: 0 lowcmd published, 0 failed
+[bridge] up (LISTEN ONLY: no rt/lowcmd writer): domain 0 iface 'eth0' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_6241 sock /tmp/g1b_6241.sock pid 6242
+[bridge] QUIT: 0 lowcmd published, 0 failed
+DETACHED_RO_OK
+[startup] g1_bridge pid 6271: <PC2_PROJECT>/scripts/deploy/bridge/g1_bridge --domain 0 --shm /g1b_6261 --sock /tmp/g1b_6261.sock --hz 500 --wd-ms 100 --damp-kd 3 --orphan-s 10 --cpu -1 --prio 0 --iface eth0 --crc
+[startup] lowstate rate 1032 Hz, mode_machine=5 mode_pr=0 tick=2685437 CRC bad=0
+[startup] no other rt/lowcmd publisher seen in 1.0 s
+[startup] MotionSwitcher CheckMode (before confirmation): code=0 result={'form': '0', 'name': ''}
+STAGE     : AIR  -> max_vel_frac 0.3, max_abs_action 10.0, torque_clamp_factor 0.5 x effort, clamp_soft_limits False, core tilt err 20 deg, hold tilt 20 deg
+NO-POLICY : --no-policy -> R1+A is ALWAYS refused; this run only does PASSIVE / INTERP / HOLD / DAMP
+safety    : stale>20.0 ms, overrun>2.0 cycles, main-loop heartbeat>50 ms, temp>80.0 C DAMP / >=65.0 C in POLICY smooth thermal stop / >70.0 C no start (UNVERIFIED thresholds), motor-error mask 0xffffffff
+robot now : proj_grav=[-0.007 -0.007 -1.   ]  max|q - f0|=0.852 rad  max temp=47 C
+================================================================================
+Robot on the hoist / area clear / L2+B tested this session? Type 'yes' to start sending rt/lowcmd (PASSIVE damping): [startup] not confirmed
+[bridge] up: domain 0 iface 'eth0' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_6261 sock /tmp/g1b_6261.sock pid 6271
+[bridge] QUIT: 0 lowcmd published, 0 failed
+schedutil

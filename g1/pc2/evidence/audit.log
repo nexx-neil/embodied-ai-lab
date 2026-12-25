@@ -1,0 +1,32 @@
+rc_auto_20261225_192559_896228737 auto-sequence finished
+HOLD RTF 0.938 peak dq 0.075 age max 2.88 
+STANDBY_PRE RTF 0.941 peak dq 3.289 age max 5.07 
+POLICY RTF 0.930 peak dq 18.745 age max 5.08 peak err 15.79
+STANDBY_POST RTF 0.933 peak dq 6.485 age max 8.94 
+complete True
+rc_endlog_20261225_193058_786344472 auto-sequence finished
+HOLD RTF 0.986 peak dq 0.069 age max 1.11 
+STANDBY_PRE RTF 0.993 peak dq 3.167 age max 0.87 
+POLICY RTF 0.996 peak dq 18.635 age max 0.93 peak err 13.15
+STANDBY_POST RTF 0.994 peak dq 10.496 age max 0.96 
+complete True
+rc_endlog_20261225_193202_978637514 auto-sequence finished
+HOLD RTF 1.000 peak dq 0.068 age max 0.54 
+STANDBY_PRE RTF 0.985 peak dq 3.259 age max 3.78 
+POLICY RTF 0.990 peak dq 18.465 age max 1.80 peak err 13.27
+STANDBY_POST RTF 0.989 peak dq 12.416 age max 1.42 
+complete True
+rc_fine_20261225_192843_718890165 DeployCore abort in POLICY at frame 585: joint velocity right_knee_joint 16.7 rad/s
+HOLD RTF 0.878 peak dq 0.084 age max 0.88 
+STANDBY_PRE RTF 0.861 peak dq 2.968 age max 4.76 
+POLICY RTF 0.840 peak dq 19.409 age max 6.39 peak err 12.43
+complete False
+rc_kd10_20261225_192755_395130682 auto-sequence: standby start condition not met within 10.0 s (max|dq| = 0.61 rad/s (left_shoulder_yaw_joint) >= 0.5)
+HOLD RTF 0.948 peak dq 5.489 age max 2.53 
+complete False
+rc_paced_20261225_193000_914828171 stale lowstate: 20.2 ms since last new state (limit 20.0 ms)
+HOLD RTF 0.982 peak dq 0.069 age max 1.25 
+STANDBY_PRE RTF 0.961 peak dq 3.092 age max 8.63 
+POLICY RTF 0.958 peak dq 22.143 age max 9.28 peak err 15.74
+STANDBY_POST RTF 0.922 peak dq 0.009 age max 10.22 
+complete False

@@ -1,0 +1,45 @@
+{
+ "summary": {
+  "clips": 1,
+  "failed": 0,
+  "mean_norm_return": 0.9499231620087265,
+  "step_weighted_norm_return": 0.9499231620087265,
+  "tilt_mean_deg": 2.877709415371857,
+  "tilt_max_deg_p50": 7.650706768035889,
+  "tilt_max_deg_p95": 7.650706768035889,
+  "tilt_max_deg_max": 7.650706768035889,
+  "clips_tilt_over_20deg": 0,
+  "terms": {
+   "motion_global_root_pos": 0.00966329030007705,
+   "motion_global_root_ori": 0.00985899077816594,
+   "motion_body_pos": 0.019599029944799735,
+   "motion_body_ori": 0.018679816742793433,
+   "motion_body_lin_vel": 0.018635409788168904,
+   "motion_body_ang_vel": 0.019004554801664644,
+   "action_rate_l2": -0.0004487888560653729,
+   "joint_limit": 0.0
+  }
+ },
+ "clips": [
+  {
+   "name": "shanshenbu",
+   "frames": 359,
+   "steps": 359,
+   "norm_return": 0.9499231620087265,
+   "failed": false,
+   "fail_step": -1,
+   "terms": {
+    "motion_global_root_pos": 0.00966329030007705,
+    "motion_global_root_ori": 0.00985899077816594,
+    "motion_body_pos": 0.019599029944799735,
+    "motion_body_ori": 0.018679816742793433,
+    "motion_body_lin_vel": 0.018635409788168904,
+    "motion_body_ang_vel": 0.019004554801664644,
+    "action_rate_l2": -0.0004487888560653729,
+    "joint_limit": 0.0
+   },
+   "tilt_mean_deg": 2.8777094153718576,
+   "tilt_max_deg": 7.650706768035889
+  }
+ ]
+}

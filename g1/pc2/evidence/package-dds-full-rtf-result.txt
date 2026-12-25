@@ -1,0 +1,7 @@
+Expected final frame: 1096; completed: False
+DAMP: DeployCore abort in POLICY at frame 542: tilt error 21 deg; clean bridge exit: True
+Bridge LowCmd 17342, failed 0, watchdog 0; CRC 0; ring lost 0
+HOLD: 1.00 s, max ref-tilt nan deg, max temp 0 C
+STANDBY_PRE: 12.00 s, max ref-tilt 2.50 deg, max temp 0 C
+POLICY: 10.80 s, max ref-tilt 18.27 deg, max temp 0 C
+full: CHECK LOGS

@@ -1,0 +1,6 @@
+Expected final frame: 1096; completed: False
+DAMP: stale lowstate: 21.6 ms since last new state (limit 20.0 ms); clean bridge exit: True
+Bridge LowCmd 10913, failed 0, watchdog 0; CRC 0; ring lost 0
+HOLD: 1.00 s, max ref-tilt nan deg, max temp 0 C
+STANDBY_PRE: 11.22 s, max ref-tilt 5.02 deg, max temp 0 C
+full: CHECK LOGS

@@ -1,0 +1,33 @@
+PASS  stream rate 500 + NOW  531.9 Hz, gap p99 2.56 max 26.37 ms
+PASS  NOW latency  p50 0.574 p99 1.422 max 1.582 ms (n 71)
+PASS  watch counts (self-delivery)  lc_count 1074 n_pub 1074
+PASS  bridge-side publish gaps  max gap 2.17 ms, >2 periods 0, slowest Write 0.20 ms
+PASS  q measured  
+PASS  watchdog fired  
+PASS  watchdog damping cmd  
+PASS  watchdog latched  
+PASS  QUIT stops stream  rc 0
+1798105589.352856 [2]  g1_bridge: selected interface "lo" is not multicast-capable: disabling multicast
+[bridge] up: domain 2 iface 'lo' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_6162 sock /tmp/g1b_6162.sock pid 6177
+[bridge] first runner command: rt/lowcmd stream starts
+[bridge] WATCHDOG (runner silent, last command 101.9 ms ago): latched damping kd 3.0
+[bridge] QUIT: 1252 lowcmd published, 0 failed
+
+ALL PASS
+MotionSwitcher CheckMode: code=0 result={'form': '0', 'name': ''}  -> no motion mode active
+rt/lowstate  iface=eth0 domain=0  msgs=704  rate= 803.0 Hz  gap max/p99=1.6/1.4 ms  age=8.6 ms
+tick=2662974  tick rate=1050.9/s  dtick/msg min/med/max=0/1/23  (tick constant => sim or frozen)   CRC bad 0/704
+mode_machine=5 [OK]   mode_pr=0 (0=PR, 1=AB)
+MotionSwitcher CheckMode: code=0 result={'form': '0', 'name': ''}  -> no motion mode active
+IMU quat wxyz=[-0.090 +0.002 +0.004 +0.996]  proj_gravity=[-0.006 -0.007 -1.000] (upright ~ [0 0 -1])  tilt=  0.5 deg
+gyro=[-0.003 +0.011 -0.001] rad/s  acc=[-0.030 -0.034 +9.669]  rpy=[+0.007 -0.006 -2.960]
+remote: keys=0x0000  pressed=-   (runner combos: L2+up=interp, R1+A=policy, L2+B=DAMP)
+27 right_wrist_pitch_joint      -0.069   0.012  -0.069   0.000  -1.453   1.453     41/36    0x0 
+28 right_wrist_yaw_joint        -0.253  -0.025  -0.253   0.000  -1.453   1.453     41/36    0x0 
+max temperature 47 C (runner: R1+A refused > 70 C, DAMP > 80 C; field semantics and thresholds UNVERIFIED)
+motors 29..34 q: 0.00 0.00 0.00 0.00 0.00 0.00
+lowstate 1042 Hz over 3.0 s; gap p50 0.989 p99 1.170 max 1.402 ms; ring entries lost 0; CRC bad total 0 of 3637
+mode_machine 5  mode_pr 0  tick 2666780  max temp 47 C  quat [-0.091  0.002  0.004  0.996]  motorstate nonzero 0
+rt/lowcmd samples from other publishers during the check: 0
+[bridge] up (LISTEN ONLY: no rt/lowcmd writer): domain 0 iface 'eth0' crc 1 hz 500 wd 100 ms damp kd 3.0 shm /g1b_6206 sock /tmp/g1b_6206.sock pid 6207
+[bridge] QUIT: 0 lowcmd published, 0 failed
